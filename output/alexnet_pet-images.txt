@@ -1,0 +1,26 @@
+
+
+*** Results Summary for CNN Model Architecture ALEXNET ***
+N Images            :  40
+N Dog Images        :  30
+N Not-Dog Images    :  10
+pct_match           : 0.750000
+pct_correct_dogs    : 100.000000
+pct_correct_breed   : 80.000000
+pct_correct_notdogs : 100.000000
+Incorrect Dog Breed Classifications:
+
+True Label : beagle
+Classified Label : walker hound, walker foxhound
+True Label : boston terrier
+Classified Label : basenji
+True Label : beagle
+Classified Label : english foxhound
+True Label : golden retriever
+Classified Label : tibetan mastiff
+True Label : great pyrenees
+Classified Label : kuvasz
+True Label : golden retriever
+Classified Label : afghan hound, afghan
+
+** Total Elapsed Runtime: 0:0:0

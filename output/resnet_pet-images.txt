@@ -1,0 +1,24 @@
+
+
+*** Results Summary for CNN Model Architecture RESNET ***
+N Images            :  40
+N Dog Images        :  30
+N Not-Dog Images    :  10
+pct_match           : 0.825000
+pct_correct_dogs    : 100.000000
+pct_correct_breed   : 90.000000
+pct_correct_notdogs : 90.000000
+Incorrect Dog Classifications:
+
+True Label : cat
+Classified Label : norwegian elkhound, elkhound
+Incorrect Dog Breed Classifications:
+
+True Label : beagle
+Classified Label : walker hound, walker foxhound
+True Label : golden retriever
+Classified Label : leonberg
+True Label : great pyrenees
+Classified Label : kuvasz
+
+** Total Elapsed Runtime: 0:0:1
